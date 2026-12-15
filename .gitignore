@@ -4,3 +4,8 @@ local.properties
 .idea/
 build/
 captures/
+# SQLite database files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
